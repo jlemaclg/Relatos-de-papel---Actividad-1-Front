@@ -1,0 +1,12 @@
+.cart-item {
+  display: grid; grid-template-columns: 56px 1fr auto; gap: .75rem;
+  align-items: center; padding: .6rem 0; border-bottom: 1px dashed #eee;
+}
+.cart-item__image { border-radius: .4rem; }
+.cart-item__info { display: grid; gap: .15rem; }
+.cart-item__title { margin: 0; font-size: .95rem; }
+.cart-item__meta { margin: 0; color: #6b7280; font-size: .9rem; }
+.cart-item__remove {
+  background: #ef4444; color: #fff; border: 0; padding: .35rem .6rem;
+  border-radius: .5rem; cursor: pointer;
+}

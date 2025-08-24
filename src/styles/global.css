@@ -1,0 +1,35 @@
+/* Reset muy ligero */
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; font-family: system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+
+/* BEM: bloque landing */
+.landing {
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  background: #fafafa;
+}
+
+.landing__card {
+  width: 100%;
+  max-width: 560px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,.06);
+}
+
+.landing__title { font-size: 1.8rem; margin: 0 0 0.75rem; }
+.landing__subtitle { color: #666; margin: 0 0 1.5rem; }
+.landing__btn {
+  background: #2563eb; /* azul */
+  color: #fff;
+  border: 0;
+  padding: .8rem 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.landing__btn:focus { outline: 3px solid #93c5fd; outline-offset: 2px; }
